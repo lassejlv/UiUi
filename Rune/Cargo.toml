@@ -1,0 +1,16 @@
+[package]
+name = "uiui-rune"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[features]
+tooling = ["rune/tooling"]
+
+[dependencies]
+rune = { git = "https://github.com/anomalyco/rune", rev = "1e5d03304502a6ab1e0d1896f06fcc160400852f" }
+rune-fx = { git = "https://github.com/anomalyco/rune", rev = "1e5d03304502a6ab1e0d1896f06fcc160400852f" }
+rune-gpu = { git = "https://github.com/anomalyco/rune", rev = "1e5d03304502a6ab1e0d1896f06fcc160400852f" }
+
+[profile.dev]
+debug = 0
