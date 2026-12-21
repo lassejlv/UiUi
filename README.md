@@ -75,6 +75,7 @@ spring.update(position, velocity, 100, 1.0 / 60.0);
 
 `KitGallery` is the cross-platform component gallery exercising the full UiUi catalog:
 
+- **Rust + Rune**: `cd Rune && cargo run --locked` opens the native desktop port of the 22 gallery pages. `cargo run --locked --example cover` runs the [interactive cover and reusable Rust controls](Rune/PORTING.md).
 - **macOS & iOS**: Open [`KitGallery/Darwin/KitGallery.xcodeproj`](KitGallery/Darwin/KitGallery.xcodeproj), select **KitGallery** (macOS) or **KitGalleryIOS** (iPhone / iPad), and run (**⌘R**). Or build and launch on macOS with `./script/build_and_run.sh`. See [KitGallery/README.md](KitGallery/README.md).
 - **Web (WebGPU & WebGL 2)**: Build, serve, and watch the WebAssembly gallery with `./script/run_web.sh` (or `./script/build_and_run.sh --web`). See [KitGallery/Web/README.md](KitGallery/Web/README.md).
 - **Android (Vulkan)**: Build and install the Vulkan-backed Android gallery from `KitGallery/Android/`. See [KitGallery/Android/README.md](KitGallery/Android/README.md).

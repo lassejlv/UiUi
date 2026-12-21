@@ -1,0 +1,12 @@
+{
+  "events": [
+    {"t":0.05,"type":"tap","key":"Search"},
+    {"t":0.70,"type":"drag","key":"Search","dx":86,"dy":0,"dur":0.4},
+    {"t":1.65,"type":"tap","key":"show-switch"},
+    {"t":1.80,"type":"tap","key":"switch-0"},
+    {"t":2.40,"type":"tap","key":"reset"},
+    {"t":2.70,"type":"tap","key":"show-slider"},
+    {"t":2.90,"type":"drag","key":"brightness","dx":-110,"dy":0,"dur":0.4},
+    {"t":3.65,"type":"mark","name":"end"}
+  ]
+}
